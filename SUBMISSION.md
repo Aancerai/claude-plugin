@@ -10,7 +10,7 @@ Nothing here has been done. No GitHub repository exists, nothing was pushed or s
 ## Steps
 
 1. Submit the MCP server as a connector. Portal > Submit new > MCP connector > URL https://aancer.ai/mcp. Anthropic scans it and lists it as a Community connector by default. Do this first, so it can be paired with the plugin.
-2. Create a public GitHub repository (suggestion: aancer-ai/claude-plugin; owner decides org and name) and push this folder. It must be public before the listing goes live. Add a git tag or use the default branch; the directory follows the branch or tag you choose and scans each new commit.
+2. Create a public GitHub repository (suggestion: Aancerai/claude-plugin; owner decides org and name) and push this folder. It must be public before the listing goes live. Add a git tag or use the default branch; the directory follows the branch or tag you choose and scans each new commit.
 3. Submit the plugin. Portal > Submit new > Plugin bundle > enter the repository (plugin folder is the repository root). Select Validate, fix every Blocks finding, push, Re-validate, then Submit for review. After review, pair the plugin with the connector from step 1 (same organisation).
 4. For each new version raise `version` in `.claude-plugin/plugin.json` and merge to the tracked branch.
 
@@ -37,7 +37,7 @@ Nothing here has been done. No GitHub repository exists, nothing was pushed or s
 
 ## Open decisions
 
-- GitHub organisation and repository name (suggested aancer-ai/claude-plugin). Then add `repository` to plugin.json.
+- GitHub organisation and repository name (suggested Aancerai/claude-plugin). Then add `repository` to plugin.json.
 - Licence wording: LICENSE is a draft custom licence (all rights reserved, use allowed to build AANCER extensions). The directory requires some licence; an SPDX licence such as MIT is the common choice if you want the plugin to be freely redistributable.
 - Support contact: plugin.json uses https://aancer.ai/contact (no developers@ address exists on the site).
 - Whether the MCP server should get an owner-visible usage review: the connector dashboard will show tool usage and server health.
