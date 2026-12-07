@@ -3,13 +3,27 @@
   "displayName": "AANCER",
   "version": "1.0.0",
   "description": "Build and validate AANCER extensions and signed packs (templates, agents, skills, themes, connectors, dashboards, hooks, apps) with Claude.",
-  "author": { "name": "Evntx FZCO", "url": "https://aancer.ai" },
+  "author": {
+    "name": "Evntx FZCO",
+    "url": "https://aancer.ai"
+  },
   "homepage": "https://aancer.ai/developers",
-  "license": "LicenseRef-AANCER-Plugin",
-  "keywords": ["aancer", "extensions", "packs", "ancpack", "connectors", "agents", "workflow", "themes", "sovereign-ai"],
+  "license": "MIT",
+  "keywords": [
+    "aancer",
+    "extensions",
+    "packs",
+    "ancpack",
+    "connectors",
+    "agents",
+    "workflow",
+    "themes",
+    "sovereign-ai"
+  ],
   "icon": "./assets/icon.svg",
   "documentationUrl": "https://aancer.ai/developers",
   "supportUrl": "https://aancer.ai/contact",
   "privacyPolicyUrl": "https://aancer.ai/privacy",
-  "termsOfServiceUrl": "https://aancer.ai/terms"
+  "termsOfServiceUrl": "https://aancer.ai/terms",
+  "repository": "https://github.com/aancer-ai/claude-plugin"
 }

@@ -23,7 +23,7 @@ Nothing here has been done. No GitHub repository exists, nothing was pushed or s
 | displayName, author.name in one writing system | done |
 | description, author, version set | done |
 | README of at least 40 words | done |
-| LICENSE file or license field | done: LICENSE, license "LicenseRef-AANCER-Plugin" |
+| LICENSE file or license field | done: LICENSE, license "MIT" |
 | .mcp.json valid, remote server type http, https URL | done |
 | No credentials, no scripts, no launchers, no hooks | done |
 | Only text files and SVG, each under 256 KiB, under 512 files | done |
