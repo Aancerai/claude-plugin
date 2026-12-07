@@ -1,0 +1,11 @@
+{
+  "name": "aancer-plugins",
+  "owner": { "name": "Evntx FZCO", "url": "https://aancer.ai" },
+  "plugins": [
+    {
+      "name": "aancer",
+      "source": "./",
+      "description": "Build and validate AANCER extensions and signed packs with Claude."
+    }
+  ]
+}
