@@ -36,4 +36,4 @@ Privacy policy: https://aancer.ai/privacy. Terms: https://aancer.ai/terms. Suppo
 
 ## Licence
 
-See LICENSE. Copyright Evntx FZCO, all rights reserved. The plugin files may be used to build AANCER extensions.
+MIT, see LICENSE. Copyright Evntx FZCO. The licence covers only the files in this plugin; AANCER itself is commercial software under its own licence.

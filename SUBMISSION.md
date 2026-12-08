@@ -1,6 +1,6 @@
 # Submission steps for the owner
 
-Nothing here has been done. No GitHub repository exists, nothing was pushed or submitted.
+Status 2026-12-08: all steps done. Connector AANCER Builder approved as a community connector and published (https://claude.ai/directory/connectors/aancer-builder). Repository https://github.com/Aancerai/claude-plugin is public. Plugin bundle submitted on 2026-12-08, waiting for review; pair it with the connector after approval.
 
 ## Before you start
 
@@ -37,7 +37,7 @@ Nothing here has been done. No GitHub repository exists, nothing was pushed or s
 
 ## Open decisions
 
-- GitHub organisation and repository name (suggested Aancerai/claude-plugin). Then add `repository` to plugin.json.
-- Licence wording: LICENSE is a draft custom licence (all rights reserved, use allowed to build AANCER extensions). The directory requires some licence; an SPDX licence such as MIT is the common choice if you want the plugin to be freely redistributable.
+- GitHub repository: decided, Aancerai/claude-plugin; `repository` is set in plugin.json.
+- Licence: decided by the owner on 2026-12-07, MIT (LICENSE, license "MIT" in plugin.json). It covers only the plugin files, not AANCER itself.
 - Support contact: plugin.json uses https://aancer.ai/contact (no developers@ address exists on the site).
 - Whether the MCP server should get an owner-visible usage review: the connector dashboard will show tool usage and server health.
